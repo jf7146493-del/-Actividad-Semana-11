@@ -1,0 +1,4 @@
+La interfaz tendría un formulario para crear una nueva causa comunitaria, con campos para el título, la descripción y la fecha. 
+También mostraría una lista de las causas disponibles para que los usuarios puedan conocerlas.
+ Cada causa tendría un botón para apoyar la iniciativa y un contador que indique cuántos apoyos ha recibido. 
+ Además, la plataforma tendría un diseño sencillo, fácil de usar y organizado, sin mostrar información privada o datos personales de los usuarios.
